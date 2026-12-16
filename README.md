@@ -34,11 +34,8 @@
 
 [![GitHub](https://img.shields.io/badge/GITHUB-caua--coder777-181717?style=for-the-badge&logo=github)](https://github.com/caua-coder777)
 
-[![caua-coder777](https://img.shields.io/badge/GITHUB-caua--coder777-181717?style=for-the-badge&logo=github)](https://github.com/caua-coder777)
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-@cauazrchi-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/cauazrchi)
 
-[![Instagram](https://img.shields.io/badge/INSTAGRAM-@SEU_INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/SEU_INSTAGRAM)
-
-[![@cauazrchi](https://img.shields.io/badge/INSTAGRAM-@cauazrchi-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/cauazrchi)
 
 </div>
 
