@@ -46,7 +46,7 @@
 
 <div align="left">
 
-<img src="https://skillicons.dev/icons?i=html,css,python,arduino,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,python,arduino,github" />
 
 </div>
 
