@@ -64,8 +64,6 @@
 
 ---
 
-### ⚡ Transformando ideias em projetos.
 
-**Obrigado pela visita! 🚀**
 
 </div>
