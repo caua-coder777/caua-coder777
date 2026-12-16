@@ -1,25 +1,54 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0066CC,100:00D4FF&height=180&section=header&text=Cauã&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Technology%20Enthusiast&descAlignY=55&descSize=17"/>
-
-# 👋 Olá, eu sou o Cauã!
-
-### 💻 Desenvolvedor em constante evolução 🚀
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/caua-coder777)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:0066CC,100:00D4FF&height=120&section=header" width="100%"/>
 
 </div>
+
+<table border="0">
+<tr>
+<td width="30%" align="center" valign="middle">
+
+<img src="SUA_FOTO_AQUI" width="200" style="border-radius: 50%;"/>
+
+</td>
+
+<td width="70%" valign="middle">
+
+# Olá, eu sou o Cauã! 👋
+
+### 💻 Developer | Technology Enthusiast
+
+📍 Brasil 🇧🇷
+
+🚀 Desenvolvedor em constante evolução.
+
+💡 Apaixonado por programação, tecnologia e inovação.
+
+🔧 Interesse em hardware, eletrônica e desenvolvimento.
+
+🎯 Sempre aprendendo e criando novos projetos.
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 👨‍💻 Sobre mim
 
--  Obcecado por tecnologia e programação.
--  Conhecimento em informática e desenvolvimento.
--  Interesse em hardware, eletrônica e Arduino.
--  Explorando diferentes áreas da tecnologia.
--  Sempre buscando aprender e desenvolver novos projetos.
+Sou apaixonado por tecnologia e gosto de explorar diferentes áreas da computação. Busco desenvolver minhas habilidades, aprender novas linguagens e transformar ideias em projetos.
+
+- 💻 Informática e programação.
+- 🌐 Desenvolvimento e tecnologia.
+- 🔧 Hardware e Arduino.
+- 🚀 Novos projetos e desafios.
+
+---
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/caua-coder777)
+
+</div>
 
 ---
 
