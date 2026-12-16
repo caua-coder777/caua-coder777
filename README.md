@@ -64,18 +64,6 @@
 
 ---
 
-## 📈 Minha atividade
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=caua-coder777&theme=tokyo-night&hide_border=true)](https://github.com/caua-coder777)
-
-</div>
-
----
-
-<div align="center">
-
 ### ⚡ Transformando ideias em projetos.
 
 **Obrigado pela visita! 🚀**
