@@ -60,10 +60,11 @@
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=caua-coder777&layout=compact&theme=tokyonight&hide_border=true"/>
 
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/caua-coder777/caua-coder777/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake animation"/>
+
 </div>
 
----
 
-
-
-</div>
